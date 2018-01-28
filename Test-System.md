@@ -13,7 +13,7 @@ Test is a pass if:-
 execute(SAMPLE + CHECKER) == execute(EXPECTED + CHECKER)
 ```
 ## Linking against C programs  
-We will compile our SAMPLE test code using the TY compiler to generate LLVM-IR. The immediate representation can then by assembled by llvm-as to produce bitcode (.bc):-
+We will compile our SAMPLE test code using the TY compiler to generate LLVM-IR. The immediate representation can then be assembled by llvm-as to produce bitcode (.bc):-
 ```
 SAMPLE.ty -> (compiled using TY compiler) SAMPLE.s -> (LLVM-AS) SAMPLE.bc
 ```
