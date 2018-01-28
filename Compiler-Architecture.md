@@ -1,3 +1,18 @@
+## Folder Structure
+- tylang/  
+  - src/  
+    - common/ {..}
+    - token/ {..}
+    - parse/ {..}
+    - cgen/ {..}
+    - testsystem/ {..}
+    - CMakeLists.txt
+  - external/  
+    - cppcoretools/ {..}
+    - tinyxml2/ {..}
+  - tests/
+  - bin/
+
 # Compiler Architecture
 
 ## Components
