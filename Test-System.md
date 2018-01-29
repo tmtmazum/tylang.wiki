@@ -34,7 +34,7 @@ Here is an example of a simple test, compiled into a single XML file:
 <tytest>
 
 <sample>
-	x = {5}
+	x = int{5}
 </sample>
 
 <expected>
@@ -42,6 +42,10 @@ Here is an example of a simple test, compiled into a single XML file:
 </expected>
 
 <checker>
+  #include <cstdio>
+
+  extern int x;
+
 	int main()
 	{
 		putchar(x == 5 ? '0' : '1');
