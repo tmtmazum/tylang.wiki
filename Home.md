@@ -5,9 +5,10 @@ The following is a compiler front-end project for a toy language. For simplicity
 ## Dependencies
 - [Clang tools](http://releases.llvm.org/download.html#svn) (for compiling LLVM IR)
    - needs to be installed separately before compiling the project
-- [Python 3+](https://www.python.org/downloads/release/python-363/)
-- [CMake](https://cmake.org/download/)
+- [Python 3+](https://www.python.org/downloads/release/python-363/) (for running tests)
+   - needs to be installed separately before compiling the project
+- [CMake](https://cmake.org/download/) (for building the ty compiler)
    - needs to be installed separately before compiling the project
 - Platform-specific C++ compiler (VS 2015/17 or any other supported by CMake)
-- [cppcoretools](https://github.com/tmtmazum/cppcoretools)
+- [cppcoretools](https://github.com/tmtmazum/cppcoretools) (header-only library)
    - included as a submodule
